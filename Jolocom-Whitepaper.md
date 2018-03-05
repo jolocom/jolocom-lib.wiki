@@ -83,7 +83,7 @@ or:
 
 _{m / 73’ / signing-key’ / gaming’}_
 
-## Decentralised Identifiers (DID) and DID Document (DDO)}
+## Decentralised Identifiers (DID) and DID Document (DDO)
 
 Although the HD keypair implementation above grants to Jolocom identity users the ability to model federated identities through parent and child key pairs, infrastructure based solely on public keys has historically been plagued with usability issues. Our solution concurrently implements the concept of decentralised identifiers (DIDs) and their corresponding DID document objects (DDOs) as described in the motivation behind the W3C DID Specification:
 
