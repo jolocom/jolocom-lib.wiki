@@ -6,6 +6,20 @@ With this background in mind, Jolocom is developing a solution which provides us
 
 An identity based on HD keys allows for  the easy management of multiple 'personas' and preservation of pairwise anonymity  in context-specific interactions, as well as recovery of all of these derived key pairs with a simple seedphrase. Furthermore, our solution enables the modelling of ownership of IoT devices for integrated human/machine identity through the provisioning of HD child keys, providing Jolocom identity users a way to construct a full-fledged, decentralised digital identity which truly reflects all of their attributes -- a truly federated decentralised identity.
 
+Table of Contents
+=================
+
+   * [Self-Sovereign and Decentralised Identity By Design](#self-sovereign-and-decentralised-identity-by-design)
+      * [Design Decision Factors](#design-decision-factors)
+   * [System Architecture](#system-architecture)
+      * [Identity Generation Workflow](#identity-generation-workflow)
+      * [Hierarchical Deterministic Key Derivation](#hierarchical-deterministic-key-derivation)
+      * [Decentralised Identifiers (DID) and DID Document (DDO)}](#decentralised-identifiers-did-and-did-document-ddo)
+      * [Verified Credential Workflow](#verified-credential-workflow)
+   * [Conclusion](#conclusion)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
+
 ## Design Decision Factors
 
 **Usability** is key to enable self-sovereign identity for people with little technical background. Our design decisions are thus made with the objective of a frictionless user experience, with core features like a user-centric single-sign on solution (SSO).
