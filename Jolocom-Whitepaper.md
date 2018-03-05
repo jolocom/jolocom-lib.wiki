@@ -9,7 +9,7 @@ An identity based on HD keys allows for  the easy management of multiple 'person
 Our aim is to:
 * Provide a lightweight, global, GDPR-compliant, self-sovereign identity solution for decentralised systems which is easily deployable for non-technical users.
 * Continue to conform to existing industry standards concerning decentralised digital identities, specifically the W3C DID/DDO specification and the BIP 32/39/44 standards for the hierarchical derivation of Jolocom identity keypairs.
-* Maintain \href{https://github.com/jolocom}{open-source} releases in order to support the larger decentralised application community.
+* Maintain open source releases in order to support the larger decentralised application community.
 
 # System Architecture
 
