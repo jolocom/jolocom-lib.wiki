@@ -6,10 +6,19 @@ With this background in mind, Jolocom is developing a solution which provides us
 
 An identity based on HD keys allows for  the easy management of multiple 'personas' and preservation of pairwise anonymity  in context-specific interactions, as well as recovery of all of these derived key pairs with a simple seedphrase. Furthermore, our solution enables the modelling of ownership of IoT devices for integrated human/machine identity through the provisioning of HD child keys, providing Jolocom identity users a way to construct a full-fledged, decentralised digital identity which truly reflects all of their attributes -- a truly federated decentralised identity.
 
-Our aim is to:
-* Provide a lightweight, global, GDPR-compliant, self-sovereign identity solution for decentralised systems which is easily deployable for non-technical users.
-* Continue to conform to existing industry standards concerning decentralised digital identities, specifically the W3C DID/DDO specification and the BIP 32/39/44 standards for the hierarchical derivation of Jolocom identity keypairs.
-* Maintain open source releases in order to support the larger decentralised application community.
+## Design Decision Factors
+
+**Usability** is key to enable self-sovereign identity for people with little technical background. Our design decisions are thus made with the objective of a frictionless user experience, with core features like a user-centric single-sign on solution (SSO).
+
+**Security and secure communication** in the form of pairwise anonymous communication must be supported, either using separate identities or discardable pseudonyms. We aim to abstract the necessary complexity of a secure, privacy-aware, and GDPR-compliant identity solution with the above described focus on frictionless user experience.
+
+**Integrated IoT and multi-faceted human identity** refers to our model of identity as able to digitally reflect the multiple roles and personas that human identity necessarily contains, as well as the IoT devices which are an increasingly important aspect of our digital identities. 
+
+**Portability** of the identity created from our solution should be easy across multiple devices.
+
+**Compliance to existing industry standards and best practices** concerning decentralised digital identities, specifically the W3C DID/DDO specification and the BIP 32/39/44 standards for the hierarchical derivation of Jolocom identity keypairs.
+
+** Maintenance of open source releases** in order to support the larger decentralised application community.
 
 # System Architecture
 
