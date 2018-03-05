@@ -18,7 +18,7 @@ An identity based on HD keys allows for  the easy management of multiple 'person
 
 **Compliance to existing industry standards and best practices** concerning decentralised digital identities, specifically the W3C DID/DDO specification and the BIP 32/39/44 standards for the hierarchical derivation of Jolocom identity keypairs.
 
-** Maintenance of open source releases** in order to support the larger decentralised application community.
+**Maintenance of open source releases** in order to support the larger decentralised application community.
 
 # System Architecture
 
