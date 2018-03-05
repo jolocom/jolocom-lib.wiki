@@ -38,7 +38,7 @@ Now, decentralised identity has been unlocked. With the master key pair, users m
 
 The following sections describe how key generation and management is technically implemented.
 
-* **Path Levels** - A master keypair is derived from the seed phrase according to BIP0032. From this master keypair, child keypairs may be derived along different identity paths. An apostrophe indicates that BIP0032 hardened key derivation is used. 
+**Path Levels** - A master keypair is derived from the seed phrase according to BIP0032. From this master keypair, child keypairs may be derived along different identity paths. An apostrophe indicates that BIP0032 hardened key derivation is used. 
 
 Identity path syntax: _{m / purpose’ / context’ / entity’}_
 
@@ -48,11 +48,11 @@ Path definition: _{m / 73’ / signing-key’ / global’}_
 
 Path implementation: _{m / 73’ / 0’ / 0’}_
  
-* **Purpose** - The purpose in the context of identity key generation is set as a constant to 73’.  It describes that the keys under this node are all related to identity specific implementations. Hardened derivation is used here.
+**Purpose** - The purpose in the context of identity key generation is set as a constant to 73’.  It describes that the keys under this node are all related to identity specific implementations. Hardened derivation is used here.
 
-* **Context** - The context field specifies the context in which the key is being used. Per default only one context is defined which can be regarded as signing-key context. Customisation at this path depth allows for implementation of different personas and roles.
+**Context** - The context field specifies the context in which the key is being used. Per default only one context is defined which can be regarded as signing-key context. Customisation at this path depth allows for implementation of different personas and roles.
  
-* **Entity** - Entity defines the next path depth where keys can be further differentiated, i.e:
+**Entity** - Entity defines the next path depth where keys can be further differentiated, i.e:
 
 _{m / 73’ / signing-key’ / social-media’}_
     
