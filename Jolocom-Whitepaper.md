@@ -29,7 +29,7 @@ Currently, it exposes the following core identity management functionalities:
 1. Generation of a unique, decentralised, and permanent global identity.
 2. Derivation of child identities from this master identity to accurately model other personas and/or provision IoT devices.
 3. Creation of verifiable claims associated with the identity which may be used in further interactions with services or other parties.
-4. Association of created verifiable claims from third party with chosen identity.**
+4. Association of created verifiable claims from third party with chosen identity.
 
 * **User Interface** - The user interface exists in an independent repository from the Jolocom Library, but consumes the endpoints exposed by the Library. It is the default user interface to create and manage identities and the claims associated with each identity, and allows for this management in a visual and user-friendly way.
 
